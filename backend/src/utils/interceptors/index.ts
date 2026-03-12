@@ -1,0 +1,1 @@
+export * from 'src/utils/interceptors/ws.filter';

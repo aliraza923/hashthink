@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "code": "USD",
+        "name": "US Dollar",
+        "country": "US",
+        "symbol": "$",
+        "default": true
+    },
+    {
+        "id": 2,
+        "code": "IRR",
+        "name": "Iranian Rial",
+        "country": "IR",
+        "symbol": "﷼",
+        "default": false
+    },
+    {
+        "id": 3,
+        "code": "INR",
+        "name": "Indian Rupee",
+        "country": "IN",
+        "symbol": "₹",
+        "default": false
+    }
+]
